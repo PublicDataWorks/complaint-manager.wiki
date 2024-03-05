@@ -3,7 +3,7 @@
 - [ ] Project Overview
   - [ ] Project Infrastructure
   - [ ] Team Practices
-- [x] ADRs – [Migrated](ADRS.md)
+- [x] ADRs – [Migrated](ADRs.md)
 - [ ] Scaling Plans
   - [ ] Customize Workflow
     - [ ] NOIPM Functionality that Makes Generalization Harder
