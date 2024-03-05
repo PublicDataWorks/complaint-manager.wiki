@@ -1,8 +1,8 @@
 ## 001 - Preventing duplicate officers from being displayed when searching within a case in NOIPM
 
-<details><summary>View ADR</summary>
+<details><summary>View ADR 001</summary>
 
-### Date
+#### Date
 
 01/25/2024
 
@@ -10,7 +10,7 @@
 
 Proposed
 
-##### Context
+#### Context
 
 [Issue #328](https://github.com/PublicDataWorks/complaint-manager/issues/328) – Do not display duplicated officers in the UI
 - The `officers` table in NOIPM prod has a lot of duplicated data.
@@ -26,7 +26,7 @@ Proposed
 - Logic was added so that when searching for officers within a case, only officers with a `created_at` date equal to or after `OFFICER_ROSTER_LATEST_DATE` will be displayed.
 - [Pull request](https://github.com/PublicDataWorks/complaint-manager/pull/453)
 
-**Consequences**
+#### Consequences
 
 - The environment variable was created only in the production environment for NOIPM. Therefore, testing it locally or in CI or Staging environments will require a code change.
 - To modify the environment variable on Heroku, NOIPM prod permissions are required.
