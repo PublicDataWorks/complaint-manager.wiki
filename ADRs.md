@@ -1,16 +1,16 @@
-# 001 - Preventing duplicate officers from being displayed when searching within a case in NOIPM
+## 001 - Preventing duplicate officers from being displayed when searching within a case in NOIPM
 
-<details><summary>Dropdown test</summary>
+<details><summary>View ADR</summary>
 
-## Date
+### Date
 
 01/25/2024
 
-**Status**
+#### Status
 
 Proposed
 
-**Context**
+##### Context
 
 [Issue #328](https://github.com/PublicDataWorks/complaint-manager/issues/328) – Do not display duplicated officers in the UI
 - The `officers` table in NOIPM prod has a lot of duplicated data.
