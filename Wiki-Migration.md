@@ -1,6 +1,4 @@
-# Wiki Migration
-
-## Pages to Review from Wiki
+### Pages to Review from Wiki
 
 - [ ] Project Overview
   - [ ] Project Infrastructure
