@@ -1,6 +1,6 @@
 # 001 - Preventing duplicate officers from being displayed when searching within a case in NOIPM
 
-<details><summary>Dropdown test>
+<details><summary>Dropdown test</summary>
 
 ## Date
 
@@ -35,4 +35,4 @@ Proposed
 - Parts of the system in NOIPM that use the API endpoint /officers/search will be affected by this change.
 - The Hawaii pipeline is not affected by this decision.
 
-</summary>
+</details>
