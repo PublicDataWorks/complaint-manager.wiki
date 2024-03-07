@@ -3,7 +3,7 @@
 - [ ] Project Overview
   - [ ] Project Infrastructure
   - [ ] Team Practices
-- [x] ADRs – [Migrated](https://github.com/PublicDataWorks/complaint-manager/wiki/ADRs)
+- [x] ADRs – [Migrated](https://publicdataworks.github.io/complaint-manager/architecture-decision-records/architecture-decision-records.html)
 - [ ] Scaling Plans
   - [ ] Customize Workflow
     - [ ] NOIPM Functionality that Makes Generalization Harder
