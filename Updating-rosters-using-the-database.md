@@ -31,5 +31,5 @@
 Use these Heroku dataclips to get a CSV file:
 * [noipm-staging](https://data.heroku.com/dataclips/udoheddhlpezcenohsoyypgcvlro) (NOT PRODUCTION DATA)
 * [hcsoc-staging](https://data.heroku.com/dataclips/novfaknlvpuafkvsxwxbihvmyhgv) (NOT PRODUCTION DATA)
-* [noipm-production]()
-* [hcsoc-production]()
+* [noipm-production](https://data.heroku.com/dataclips/vazelrgetvkpampsgrvgrtuzrpzt)
+* [hcsoc-production](https://data.heroku.com/dataclips/pnjldljslhreectkfzcljnqhuyjz)
