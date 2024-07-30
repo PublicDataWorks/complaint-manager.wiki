@@ -36,10 +36,10 @@ Q: What is Auth0 and why do I need it?
 A: Auth0 is a third-party service that provides authentication for  the different environments, including the local environment and testing. Contributors will receive an Auth0 invite to set up an account, which will give them access to local and CI environments. You will use these credentials to log in and local and CI environments. They must also be set as your local machine's environment variables (see above). Separate credentials are required for each (local + CI, staging, and production) environment.
 
 Q: How do I add / remove a user on Okta/ Auth0?
-A: Please see instructions on the respective links:[ Auth0](https://sites.google.com/thoughtworks.com/tw-invisible-institute-wiki/admin-how-to-guides/auth0?authuser=0) /   [Okta](https://sites.google.com/thoughtworks.com/tw-invisible-institute-wiki/admin-how-to-guides/okta?authuser=0)
+A: Please see instructions on the respective links: [Auth0](https://github.com/PublicDataWorks/complaint-manager/wiki/Auth0-User-Guide#how-do-i-add--remove-a-user) / [Okta](https://github.com/PublicDataWorks/complaint-manager/wiki/Okta-User-Guide#how-do-i-add--remove-a-user)
 
 Q: What are the roles we support in Auth0 and Okta?
-A: Please see instructions on the respective links: [Auth0](https://sites.google.com/thoughtworks.com/tw-invisible-institute-wiki/admin-how-to-guides/auth0?authuser=0) /   [Okta](https://sites.google.com/thoughtworks.com/tw-invisible-institute-wiki/admin-how-to-guides/okta?authuser=0)
+A: Please see instructions on the respective links: [Auth0](https://github.com/PublicDataWorks/complaint-manager/wiki/Auth0-User-Guide#what-are-the-roles-we-support) / [Okta](https://github.com/PublicDataWorks/complaint-manager/wiki/Okta-User-Guide#what-are-the-roles-we-support)
 
 ## ADRs
 https://publicdataworks.github.io/complaint-manager/architecture-decision-records/architecture-decision-records.html
