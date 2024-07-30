@@ -14,7 +14,7 @@ If your app uses Auth0 for authorization and authentication, you can find answer
 1. Navigate to User Management -> Users (see above)
 2. Find the blocked user in the list (you can use the search bar if you don't immediately see them) and click on them
 3. Click "Unblock for all IPs" in the "Actions" menu
-![Unblock User](https://lh4.googleusercontent.com/dTMoFhLIqr5WKh5cpFz09EiTRBuZVFjZBu8Ic0l2XA7_o-FWBpmKzBiGbw9gCYd_XwPn9SOXlirIh0s93U8mmEvruHLNq-0jc9mdT61D1FN5oKolCcI7VTryXFc2aTzqOg=w1280)
+![Unblock User](https://drive.google.com/file/d/1KhdyBAO_pAJncM5CglnXnPv0bbHdhoCK/view?usp=sharing)
 
 # What are the roles we support?
 - Deputy-Police-Monitor - can do anything in the app
