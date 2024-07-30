@@ -1,4 +1,4 @@
-### How do I update the roster of police officers / people in custody?
+# How do I update the roster of police officers / people in custody?
 
 1. Connect with the database:
   * First download an app called [DBeaver](https://dbeaver.io/) (there are many apps that will let you manipulate a database so if you're already comfortable with one feel free to use that, but the following instructions will be DBeaver specific)
@@ -26,3 +26,10 @@
   * Select the input file with the name of the new file created for the updated roster
   * Proceed with the import by clicking on "next" and then "proceed"
   * You may see errors on this stage. Make sure to correct the errors indicated and then repeat the import process.
+
+# How Do I Generate a Compliant CSV with the Current Data?
+Use these Heroku dataclips to get a CSV file:
+* [noipm-staging](https://data.heroku.com/dataclips/udoheddhlpezcenohsoyypgcvlro) (NOT PRODUCTION DATA)
+* [hcsoc-staging]() (NOT PRODUCTION DATA)
+* [noipm-production]()
+* [hcsoc-production]()
