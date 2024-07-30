@@ -30,6 +30,6 @@
 # How Do I Generate a Compliant CSV with the Current Data?
 Use these Heroku dataclips to get a CSV file:
 * [noipm-staging](https://data.heroku.com/dataclips/udoheddhlpezcenohsoyypgcvlro) (NOT PRODUCTION DATA)
-* [hcsoc-staging]() (NOT PRODUCTION DATA)
+* [hcsoc-staging](https://data.heroku.com/dataclips/novfaknlvpuafkvsxwxbihvmyhgv) (NOT PRODUCTION DATA)
 * [noipm-production]()
 * [hcsoc-production]()
