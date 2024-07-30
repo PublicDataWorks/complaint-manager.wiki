@@ -2,7 +2,7 @@
 
 1. Connect with the database:
   * First download an app called [DBeaver](https://dbeaver.io/) (there are many apps that will let you manipulate a database so if you're already comfortable with one feel free to use that, but the following instructions will be DBeaver specific)
-  * Add a connection to your database
+  * Add a connection to your database (see [this other wiki page](https://github.com/PublicDataWorks/complaint-manager/wiki/Altering-features#how-do-i-change-these-features))
     * Find the Credentials from [data.heroku.com](https://data.heroku.com/) (login with your Heroku credentials)
     * Click on the database (there should be only one)
     * Go to the "Credentials" tab to see the credentials
